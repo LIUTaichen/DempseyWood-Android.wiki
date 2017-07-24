@@ -1,0 +1,1 @@
+![System Architecture Diagram](https://docs.google.com/drawings/d/e/2PACX-1vR-Fou8symbcp44Ikcn9moCp6aNqKq1hSN5tU2avrxQ1KFun07hw6hAu4d63r2cMgLFN6sS1YFdqMGZ/pub?w=960&h=720)
