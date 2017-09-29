@@ -10,3 +10,4 @@
 
 # Planned User stories
 1. The client should pull list of tasks from server.
+2. As an operator, I need to change the task type of past records when the hauled soil is determined to be a different type from what was previously logged so that the records can be corrected.
